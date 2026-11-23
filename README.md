@@ -4,6 +4,9 @@
 **Conveners & Coordinators:** Fr. Kenny Ang (PUSC), Prof. Piotr Roszak (UMK Toruń), Tobias Hoonhout, Anthony  
 **Target Deadline:** 15 April 2027 (Evaluation results: 30 May 2027; Project launch: October 2027)
 
+> [!NOTE]
+> **A Note for Collaborators:** This repository is an open working space to help organize our proposal dossier and coordinate across faculties. Fr. Kenny and Tobias (and any other collaborators) should feel very free to correct, amend, or rewrite anything in these drafts that is inaccurate, incomplete, or requires adjustment.
+
 ---
 
 ## 1. Directory Structure
