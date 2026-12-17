@@ -11,7 +11,7 @@
 
 ## 1. Executive Summary & Vision
 
-The **Magnifica Humanitas Working Group** represents the practical and methodological evolution of the initial Santa Croce research project, *Thomism and AI: Clarifying the Notions*. While the initial working group laid the theoretical groundwork—mapping 26 foundational AI terms against the metaphysical and cognitive psychology of Thomas Aquinas—this prospectus defines a concrete **epistemology and methodology of work** for scholars, professors, and students in higher theological and philosophical education.
+The **Magnifica Humanitas Working Group** represents the practical and methodological evolution of the research project *Thomism and AI: Clarifying the Notions*. While that working group laid the theoretical groundwork—mapping 26 foundational AI terms against the metaphysical and cognitive psychology of Thomas Aquinas—this prospectus defines a concrete **epistemology and methodology of work** for scholars, professors, and students in higher theological and philosophical education.
 
 Inspired by the Magisterium articulated in the encyclical *Magnifica Humanitas*, our foundational premise is unequivocal: **Artificial Intelligence is an instrument, not a person.** It possesses neither intentionality, consciousness, nor moral agency. It does not possess *intellectus*, nor does it produce a true *verbum mentis*. Because it is an instrument, moral and epistemic responsibility resides entirely with the human intellect and will that directs it toward an end (*ordo ad finem*). 
 
